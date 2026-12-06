@@ -1,0 +1,13 @@
+# The World — 6 December 2026
+
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/Hendr1010/news-image-20261206-entry/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/Hendr1010/news-image-20261206-entry/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+
+Entry for the make.fun bounty **news-image-20261206**: sum up 6 December's world news in one image.
+
+The image is a newspaper front page for Sunday 6 December 2026. Its lead stories are the end of the Reko Diq siege in Pakistan — 8 hostages killed (1 Australian, 2 South Africans, 5 Pakistanis), 7 attackers and 1 soldier dead, more than 1,000 people evacuated, and Barrick suspending all operations — the Gambia election count, with Barrow leading on 50.3% of the early count (Darboe 30.6%, Bensouda 12.9%, final result not yet out), and Bitcoin falling to about $40,833 on Saturday, its lowest since January 2024, down 30% since Wednesday with $3.8 billion liquidated and Trump Media paying a $25 million margin call — 19 stories in all, with a numbers panel, a world map, a DATE CHECK box, and 6 more stories. The DATE CHECK is the point of this page: the day is dated by the rule that 6 December begins at 10:00 UTC on Saturday 5 December (the first time zone), so Saturday-afternoon news counts — the Reko Diq outcome, the Gambia count, the Bitcoin low, the MI6 figure of 600,000+ Russian troops killed, the Fort Hood firing-squad execution at 13:00 CT, the Nvidia 10-Q delay and Admiral Paparo's space-weapons warning — while genuinely earlier news is left out: the F-16 going down on Friday, the Fujian tunnel fire that killed 26 on Friday, the China satellite test as reported on Friday 4 December, Bolton's sentencing on Friday and the US payrolls fall of 6,000 on Friday. Two things other front pages get wrong are corrected here: Reko Diq is reported as it ended on Saturday (8 hostages killed, operations halted), not as the hostage-taking of Friday night, and the Gambia is reported as a count in progress (Barrow leads, nothing final), not as a win.
+
+## How it runs
+
+`main.ts` (Node, standard library only) finds `entry.png` next to itself — from the program file's own location, never from the working directory — and copies it byte-for-byte to `/output/entry.png`, then checks the copy against the same limits the grader enforces (PNG, at most 1 MiB, at most 1024×1024).
